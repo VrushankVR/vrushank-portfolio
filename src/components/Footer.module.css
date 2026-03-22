@@ -1,0 +1,41 @@
+.footer {
+  padding: 0 24px;
+}
+
+.inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 32px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.copy {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.links {
+  display: flex;
+  gap: 24px;
+}
+
+.link {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  transition: color 0.25s ease;
+}
+
+.link:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 480px) {
+  .inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
