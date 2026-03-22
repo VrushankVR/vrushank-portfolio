@@ -12,9 +12,9 @@
   left: 6px;
   top: 0;
   bottom: 0;
-  width: 2px;
+  width: 1px;
   background: linear-gradient(180deg, var(--accent) 0%, var(--accent-secondary) 100%);
-  border-radius: 1px;
+  border-radius: 0;
   opacity: 0.3;
 }
 
@@ -23,23 +23,33 @@
   padding-left: 20px;
 }
 
-.dot {
-  position: absolute;
-  left: -34px;
-  top: 36px;
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: var(--gradient-primary);
-  box-shadow: 0 0 12px var(--accent-glow);
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.logoWrap {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-sm);
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-height: 48px;
 }
 
 .period {
-  font-size: 0.82rem;
-  font-weight: 600;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
   color: var(--accent);
   text-transform: uppercase;
-  letter-spacing: 1.5px;
+  letter-spacing: 1px;
 }
 
 .degree {
@@ -50,15 +60,16 @@
 }
 
 .university {
-  font-size: 1rem;
+  font-size: 0.95rem;
   color: var(--text-secondary);
   margin-bottom: 14px;
 }
 
 .coursework {
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   color: var(--text-muted);
-  line-height: 1.6;
+  line-height: 1.65;
+  font-family: var(--font-mono);
 }
 
 .courseworkLabel {
@@ -74,7 +85,7 @@
 
   .dot {
     left: -30px;
-    width: 12px;
-    height: 12px;
+    width: 8px;
+    height: 8px;
   }
 }

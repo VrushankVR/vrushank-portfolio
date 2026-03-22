@@ -53,9 +53,6 @@ export default function Contact() {
       <div className="reveal">
         <p className="section-label">Contact</p>
         <h2 className="section-title">Let&apos;s Connect</h2>
-        <p className="section-subtitle">
-          Feel free to reach out for collaborations, opportunities, or just a chat about networking and tech.
-        </p>
       </div>
 
       <div className={styles.grid}>
@@ -72,7 +69,7 @@ export default function Contact() {
               {...linkProps}
             >
               <div className={styles.iconWrap}>{item.icon}</div>
-              <div>
+              <div className={styles.textWrap}>
                 <p className={styles.label}>{item.label}</p>
                 <p className={styles.value}>{item.value}</p>
               </div>

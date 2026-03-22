@@ -15,11 +15,11 @@ export default function Hero() {
         <p className={styles.greeting}>Hi, I&apos;m</p>
         <h1 className={styles.name}>Vrushank Raja</h1>
         <p className={styles.tagline}>
-          Telecom &amp; Software Engineer
+          Network &amp; Software Engineer
         </p>
         <p className={styles.sub}>
-          MS Telecommunications @ University of Maryland · Building reliable
-          systems at the intersection of networking, cloud, and embedded software.
+          MS Telecommunications @ University of Maryland · Building resilient
+          systems at the intersection of network automation, cloud infrastructure, and protocol engineering.
         </p>
         <div className={styles.ctas}>
           <a href="#contact" className={styles.btnPrimary}>Get in Touch</a>

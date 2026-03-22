@@ -34,9 +34,6 @@ export default function Skills() {
       <div className="reveal">
         <p className="section-label">Skills</p>
         <h2 className="section-title">Technical Expertise</h2>
-        <p className="section-subtitle">
-          A diverse toolkit spanning networking protocols, cloud infrastructure, and systems programming.
-        </p>
       </div>
 
       <div className={styles.grid}>

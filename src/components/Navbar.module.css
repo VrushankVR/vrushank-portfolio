@@ -11,7 +11,7 @@
 }
 
 .scrolled {
-  background: rgba(10, 10, 15, 0.85);
+  background: rgba(7, 12, 16, 0.92);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   box-shadow: 0 1px 0 var(--border-color);
@@ -28,11 +28,11 @@
 }
 
 .logo {
-  font-family: var(--font-heading);
-  font-size: 1.5rem;
-  font-weight: 800;
-  letter-spacing: -0.5px;
-  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--accent);
   transition: opacity 0.25s ease;
 }
 
@@ -41,10 +41,7 @@
 }
 
 .logoAccent {
-  background: var(--gradient-primary);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--accent-secondary);
 }
 
 .links {
@@ -54,8 +51,9 @@
 }
 
 .link {
-  font-size: 0.88rem;
-  font-weight: 500;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 400;
   color: var(--text-secondary);
   padding: 8px 16px;
   border-radius: var(--radius-sm);
@@ -64,8 +62,8 @@
 }
 
 .link:hover {
-  color: var(--text-primary);
-  background: rgba(108, 99, 255, 0.08);
+  color: var(--accent);
+  background: rgba(61, 139, 255, 0.06);
 }
 
 /* Burger */
@@ -84,7 +82,7 @@
   width: 22px;
   height: 2px;
   background: var(--text-primary);
-  border-radius: 2px;
+  border-radius: 0;
   transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
@@ -112,7 +110,7 @@
     width: min(300px, 80vw);
     height: 100vh;
     flex-direction: column;
-    background: rgba(18, 18, 26, 0.97);
+    background: rgba(7, 12, 16, 0.98);
     backdrop-filter: blur(20px);
     padding: 96px 32px 32px;
     gap: 4px;

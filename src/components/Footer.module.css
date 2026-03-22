@@ -14,7 +14,8 @@
 }
 
 .copy {
-  font-size: 0.85rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
   color: var(--text-muted);
 }
 
@@ -24,8 +25,9 @@
 }
 
 .link {
-  font-size: 0.85rem;
-  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
   transition: color 0.25s ease;
 }
 

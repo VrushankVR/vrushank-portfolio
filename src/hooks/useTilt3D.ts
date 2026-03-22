@@ -7,7 +7,7 @@ import { useCallback } from 'react';
  * Usage: apply onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave}
  * and style={{ transformStyle: 'preserve-3d', perspective: '800px' }} on containers.
  */
-export function useTilt3D(intensity: number = 12) {
+export function useTilt3D(intensity: number = 4) {
   const handleMouseMove = useCallback(
     (e: React.MouseEvent<HTMLElement>) => {
       const el = e.currentTarget;
@@ -20,8 +20,8 @@ export function useTilt3D(intensity: number = 12) {
       const rotateX = ((y - centerY) / centerY) * -intensity;
       const rotateY = ((x - centerX) / centerX) * intensity;
 
-      el.style.transform = `perspective(800px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
-      el.style.transition = 'transform 0.1s ease';
+      el.style.transform = `perspective(1200px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.015, 1.015, 1.015)`;
+      el.style.transition = 'transform 0.15s ease';
 
       // Move the inner glow
       const glowX = (x / rect.width) * 100;
@@ -34,8 +34,8 @@ export function useTilt3D(intensity: number = 12) {
 
   const handleMouseLeave = useCallback((e: React.MouseEvent<HTMLElement>) => {
     const el = e.currentTarget;
-    el.style.transform = 'perspective(800px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
-    el.style.transition = 'transform 0.5s cubic-bezier(0.16, 1, 0.3, 1)';
+    el.style.transform = 'perspective(1200px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+    el.style.transition = 'transform 0.6s cubic-bezier(0.16, 1, 0.3, 1)';
   }, []);
 
   return { handleMouseMove, handleMouseLeave };

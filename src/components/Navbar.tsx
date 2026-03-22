@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import styles from './Navbar.module.css';
 
 const navLinks = [
-  { label: 'About', href: '#about' },
+  { label: 'Education', href: '#about' },
   { label: 'Skills', href: '#skills' },
   { label: 'Experience', href: '#experience' },
   { label: 'Projects', href: '#projects' },

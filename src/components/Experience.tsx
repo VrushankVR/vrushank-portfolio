@@ -30,9 +30,6 @@ export default function Experience() {
       <div className="reveal">
         <p className="section-label">Experience</p>
         <h2 className="section-title">Professional Journey</h2>
-        <p className="section-subtitle">
-          Engineering reliable software for safety-critical automotive systems.
-        </p>
       </div>
 
       <div className={styles.timeline}>

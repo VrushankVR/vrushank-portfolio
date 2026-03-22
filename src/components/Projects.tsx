@@ -43,9 +43,6 @@ export default function Projects() {
       <div className="reveal">
         <p className="section-label">Projects</p>
         <h2 className="section-title">Featured Work</h2>
-        <p className="section-subtitle">
-          Hands-on projects spanning network automation, cloud benchmarking, and wireless systems.
-        </p>
       </div>
 
       <div className={styles.grid}>
